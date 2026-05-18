@@ -1,0 +1,25 @@
+{
+  "timeZone": "Etc/GMT",
+  "dependencies": {
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "oauthScopes": ["https://www.googleapis.com/auth/drive.addons.metadata.readonly", "https://www.googleapis.com/auth/drive.file", "https://www.googleapis.com/auth/documents"],
+  "runtimeVersion": "V8",
+  "addOns": {
+    "common": {
+      "name": "Project Workspace Launcher",
+      "logoUrl": "https://lh3.googleusercontent.com/d/1rTHLrnwc7mop2xAmHRhK2bCy1hfHGXRt",
+      "homepageTrigger": {
+        "runFunction": "buildSidebar"
+      }
+    },
+    "drive": {
+      "homepageTrigger": {
+        "runFunction": "buildSidebar"
+      },
+      "onItemsSelectedTrigger": {
+        "runFunction": "buildSidebar"
+      }
+    }
+  }
+}
